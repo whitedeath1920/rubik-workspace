@@ -1,0 +1,68 @@
+# 01 - Geometry, pieces, orbits, and moves
+
+## 1. Dimension parameters
+
+$$
+n=\{x\in\mathbb{Z}\mid x\ge 2\}
+$$
+
+$$
+h = \lfloor \frac{n}{2} \rfloor 
+$$
+
+$$
+\delta = n \bmod 2 
+$$
+
+$$
+K = h - 1
+$$
+
+Thus $K = (n - 2 - \delta)$, $h = K + 1$ and $K \geq 0$.
+$K$ is the number of non-degenerate concentric circles (orbits) of the cube.
+
+## 2. Coordinates and positions
+
+The cubie positions live in the integer lattices
+
+
+$$
+C_n=\{c\in\mathbb{Z}\;\mid\;-h\le c\le h, \text{and }(n\text{ is odd or}\ c\ne 0)\}
+$$
+
+$$
+P_n={(x,y,z)\in C_n^3\;\mid\;\max\bigl(|x|,|y|,|z|\bigr)=h}
+$$
+
+The condition $\max\bigl(|x|,|y|,|z|\bigr)=h$ says that the position is on the surface shell. For even $n$, the coordinate $0$ is not used; the lattice has a gap at the centre, which is exactly why a physical even cube has no central slice of cubies.
+
+The number of positions is:
+
+$$
+|P_n| = n^3 - (n-2)^3 = 6n^2 - 12n + 8
+$$
+
+Equivalently,
+
+$$
+|P_n| = 8 + 18\delta + 24K(K + \delta + 1)
+$$
+
+The first formula is the simplest count; the second is the orbit count derived in [`4`](<01_geometry#4. Piece classes and orbits>).
+
+## 3. Faces
+
+The six faces are fixed in space by their outward normals:
+
+| Face | Normal | Axis |
+|---|---|---|
+| `U` | `(0, 1, 0)` | `+y` |
+| `F` | `(0, 0, 1)` | `+z` |
+| `R` | `(1, 0, 0)` | `+x` |
+| `D` | `(0,-1, 0)` | `-y` |
+| `B` | `(0, 0,-1)` | `-z` |
+| `L` | `(-1,0, 0)` | `-x` |
+
+A position `p` has a sticker on face `X` if the relevant coordinate is `+h` (for `U`, `F` ,`R`) or `-h` () $\mapsto$
+
+## 4. Piece classes and orbits
