@@ -1,0 +1,12 @@
+[package]
+name = "cube_core"
+version = "0.1.0"
+edition = "2024"
+description = "nxnxn Rubik's cube state engine: packing, moves, solvability, snapshots"
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[dependencies]
+rand = "0.10.5"
+
