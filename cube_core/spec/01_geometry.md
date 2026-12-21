@@ -63,6 +63,12 @@ The six faces are fixed in space by their outward normals:
 | `B` | `(0, 0,-1)` | `-z` |
 | `L` | `(-1,0, 0)` | `-x` |
 
-A position `p` has a sticker on face `X` if the relevant coordinate is `+h` (for `U`, `F` ,`R`) or `-h` () $\mapsto$
+A position `p` has a sticker on face `X` if the relevant coordinate is `+h` (for `U`, `F` ,`R`) or `-h` (for `D`, `B`, `L`). Or in other words:
+
+$$
+p \mapsto \{ i: |p_i| = h \}
+$$
+
+That means `p` has size 3 for a corner, 2 for an edge, and 1 for a face centre.
 
 ## 4. Piece classes and orbits
