@@ -86,7 +86,30 @@ Let `c` be the unique non-extreme coordinate.
 
 - `c = 0` (only when $\delta = 1$): **single edge**. There are 12 positions, one orbit, denoted `Edge`; a permutation state is  $\tau \in S_{12}$
 
-- `c = 1..K` (all `n`): **wing/coupled edges**. The value `|c|` is the **circle** of the wing. For each circle `c` there are 24 positions; a permutation state is $\rho_c \in S_{24}$. The code's coupled-edge group `g = K -c` enumerates circle `c` (`g = 0` is the outermost circle `c = K`).
+- `c = 1..K` (all `n`): **wing/coupled edges**. The value `|c|` is the **circle** of the wing. For each circle `c` there are 24 positions; a permutation state is $\rho_c \in S_{24}$. The code's coupled-edge group `g = K - c` enumerates circle `c` (`g = 0` is the outermost circle `c = K`).
 
 A wing position has a **type** $\text{type}(p) = \text{sgn}(c) \in \{0, 1\}$ where (`0` = minus, `1` = plus). The two positions of one physical edge are those with the same two extreme coordinates; there are 12 such pais per circle.
 
+### 4.3 Face centres (`k = 1`, all `n`)
+
+Let `(u, v)` be the two non-extreme coordinates. A face-centre position is one of the following; the **circle** is the magnitude shown.
+
+| Family | Condition on `(u,v)` | Presence | Circle | Pieces |
+| --- | --- | --- | --- | --- |
+| fixed centre | `(u,v) = (0,0)` | odd `n` | — | 6 |
+| `+`-centre (centre edge) | `{u,v} = {0, a}` | odd `n` | `a` | `24K` |
+| X-centre (centre corner) | $\mid u \mid =  \mid v \mid = a$ | all `n` | `a` | `24K` |
+| O-centre (oblique) | $\mid u \mid,\mid v \mid$ nonzero and distinct | all `n` | $max(\mid u \mid,\mid v \mid)$ | `24K(K-1)` |
+
+For an O-centre, write
+
+```text
+m = max(|u|, |v|)        (major magnitude, 2 <= m <= K)
+s = min(|u|, |v|)        (minor magnitude, 1 <= s < m)
+epsilon = sign of the coordinate whose magnitude is s
+```
+
+The two sign choices `epsilon = +/-` give two distinct 24-piece groups
+for each pair `{m,s}`; both carry the same circle `m`. This is why the
+O-centre count is `24 K (K-1)`: there are `K(K-1)/2` pairs `{m,s}` and
+two sign groups per pair.
