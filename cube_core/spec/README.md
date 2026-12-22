@@ -4,4 +4,4 @@ This directory is the source of the mathematics of `cube_core`, is the target th
 
 ## Index
 
-  - [`Geometry`](./01_geometry.md): Coordinates, pieces, orbits, moves.
+- [`Geometry`](./01_geometry.md): Coordinates, pieces, orbits, moves.
