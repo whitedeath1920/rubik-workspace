@@ -114,3 +114,17 @@ for each pair `{m,s}`; both carry the same circle `m`. This is why the
 O-centre count is `24 K (K-1)`: there are `K(K-1)/2` pairs `{m,s}` and
 two sign groups per pair
 
+### 4.4 Orbit summary
+
+| Code family | Symbol | Groups | Pieces/group | Presence | Total |
+| --- | --- | ---: | ---: | --- | ---: |
+| corners | `Corner` | 1 | 8 | all | 8 |
+| single edges | `Edge` | 1 | 12 | odd | $12 \delta$ |
+| fixed centres | `Center` | 1 | 6 | odd | $6 \delta$ |
+| X-centres | `X` | $K$ | 24 | all | $24K$ |
+| `+`-centres | `P` | $K \delta$ | 24 | odd | $24K\delta$ |
+| O-centres | `O` | $K(K-1)$ | 24 | all | $24K(K-1)$ |
+| wings | `CE` | $K$ | 24 | all | $24K$ |
+
+The total number of pieces is $8 + 18 \delta + 24K(K + \delta + 1)$.
+
